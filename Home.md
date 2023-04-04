@@ -1,1 +1,1 @@
-Welcome to the 2023_E2FESTA wiki!
+Wiki 첫번째 페이지
